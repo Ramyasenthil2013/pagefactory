@@ -1,0 +1,8 @@
+
+<suite name="Bankaccount suite" >
+  <test name="login test" >
+    <classes>
+      <class name="testpackage.logintest"/>
+    </classes>
+  </test>
+  </suite>

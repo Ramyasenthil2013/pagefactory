@@ -1,0 +1,10 @@
+<suite name="Bankaccount suite" >
+  <test name="Account test" >
+    <classes>
+      <class name="testpackage.Logintest"/>
+      <class name="testpackage.Addaccounttest"/>
+      <class name="testpackage.Accountfiltertest"/>
+      <class name="testpackage.Logouttest"/>
+    </classes>
+  </test>
+  </suite>

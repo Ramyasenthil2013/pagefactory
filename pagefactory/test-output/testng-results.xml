@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-17T19:55:30 IST" name="Bankaccount suite" finished-at="2026-03-17T19:55:43 IST" duration-ms="12846">
+    <groups>
+      <group name="smoke">
+        <method signature="Logintest.successfullogin()[pri:0, instance:testpackage.Logintest@1f2586d6]" name="successfullogin" class="testpackage.Logintest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-03-17T19:55:30 IST" name="Account test" finished-at="2026-03-17T19:55:43 IST" duration-ms="12846">
+      <class name="testpackage.Logintest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Logintest@1f2586d6]" started-at="2026-03-17T19:55:30 IST" name="setup" finished-at="2026-03-17T19:55:33 IST" duration-ms="3263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="successfullogin()[pri:0, instance:testpackage.Logintest@1f2586d6]" started-at="2026-03-17T19:55:33 IST" name="successfullogin" finished-at="2026-03-17T19:55:34 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- successfullogin -->
+      </class> <!-- testpackage.Logintest -->
+      <class name="testpackage.Addaccounttest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Addaccounttest@6ad82709]" started-at="2026-03-17T19:55:34 IST" name="setup" finished-at="2026-03-17T19:55:34 IST" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="add(java.lang.String,java.lang.String)[pri:0, instance:testpackage.Addaccounttest@6ad82709]" started-at="2026-03-17T19:55:34 IST" name="add" data-provider="account" finished-at="2026-03-17T19:55:36 IST" duration-ms="1931" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Account1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Addaccounttest@6ad82709]" started-at="2026-03-17T19:55:36 IST" name="setup" finished-at="2026-03-17T19:55:36 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="add(java.lang.String,java.lang.String)[pri:0, instance:testpackage.Addaccounttest@6ad82709]" started-at="2026-03-17T19:55:36 IST" name="add" data-provider="account" finished-at="2026-03-17T19:55:38 IST" duration-ms="1876" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Account2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Addaccounttest@6ad82709]" started-at="2026-03-17T19:55:38 IST" name="setup" finished-at="2026-03-17T19:55:38 IST" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="add(java.lang.String,java.lang.String)[pri:0, instance:testpackage.Addaccounttest@6ad82709]" started-at="2026-03-17T19:55:38 IST" name="add" data-provider="account" finished-at="2026-03-17T19:55:40 IST" duration-ms="1976" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Account3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[20000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add -->
+      </class> <!-- testpackage.Addaccounttest -->
+      <class name="testpackage.Logouttest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Logouttest@7817fd62]" started-at="2026-03-17T19:55:42 IST" name="setup" finished-at="2026-03-17T19:55:42 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Logout()[pri:0, instance:testpackage.Logouttest@7817fd62]" started-at="2026-03-17T19:55:42 IST" name="Logout" finished-at="2026-03-17T19:55:43 IST" duration-ms="747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+      </class> <!-- testpackage.Logouttest -->
+      <class name="testpackage.Accountfiltertest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Accountfiltertest@510f3d34]" started-at="2026-03-17T19:55:40 IST" name="setup" finished-at="2026-03-17T19:55:40 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="FilterAccount()[pri:0, instance:testpackage.Accountfiltertest@510f3d34]" started-at="2026-03-17T19:55:40 IST" name="FilterAccount" finished-at="2026-03-17T19:55:42 IST" duration-ms="1755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FilterAccount -->
+      </class> <!-- testpackage.Accountfiltertest -->
+    </test> <!-- Account test -->
+  </suite> <!-- Bankaccount suite -->
+</testng-results>
